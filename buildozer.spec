@@ -15,7 +15,7 @@ package.name = mstiworld
 package.domain = org.msti
 
 # (str) Source code where the main.py live
-source.dir = src
+source.dir = .
 
 # (list) Source files to include (leave empty to include all the files)
 source.include_exts = py
